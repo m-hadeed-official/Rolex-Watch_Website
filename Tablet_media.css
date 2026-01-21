@@ -1,0 +1,48 @@
+.hero{
+    flex-flow: row-reverse;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 2rem;
+    padding-top: 3rem;
+}
+
+.hero_product_description {
+    align-self: flex-end;
+  
+}
+.hero_watch_image_container {
+    padding: 0px;
+  
+}
+.hero_buttons{
+    justify-self: end;
+}
+
+
+
+
+
+.our_story_section{
+    flex-flow: row-reverse;
+    justify-content: center;
+}
+
+
+
+
+.review_section{
+    flex-flow: row-reverse;
+    justify-content: center;
+    gap: 2rem;
+}
+.review_image_container{
+    height: fit-content;
+    align-self: center;
+}
+
+
+
+.footer_links{
+    flex-flow: row;
+    justify-content: space-between;
+}

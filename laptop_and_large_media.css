@@ -1,0 +1,9 @@
+
+.featured_cards_container{
+    flex-flow: row;
+    justify-content: center;
+}
+.featured_card{
+    padding: 2.5rem;
+    
+}

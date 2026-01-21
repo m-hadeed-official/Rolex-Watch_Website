@@ -1,0 +1,77 @@
+button, 
+.atc_button, 
+.discover_button, 
+.card_atc_button,
+input[type="button"] {
+    transition: all 0.3s ease; 
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+}
+
+button:hover, 
+.atc_button:hover, 
+.discover_button:hover,
+input[type="button"]:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    filter: brightness(1.1); 
+}
+
+button:active, 
+.atc_button:active, 
+.discover_button:active {
+    transform: translateY(1px);
+}
+
+
+.featured_card_image, 
+.product_card_image {
+    transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.featured_card:hover .featured_card_image, 
+.product_card:hover .product_card_image {
+    transform: scale(1.1); 
+}
+
+
+
+nav ul li a img {
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+nav ul li a:hover img {
+    transform: scale(1.2);
+    opacity: 0.7;
+}
+
+#social_icons_container img {
+    transition: transform 0.3s ease;
+}
+
+#social_icons_container img:hover {
+    transform: rotate(15deg) scale(1.2);
+}
+
+
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero_watch_image_container {
+    animation: fadeInUp 1s ease-out forwards;
+}
+
+.hero_product_description {
+    animation: fadeInUp 1s ease-out 0.3s forwards;
+    opacity: 0; 
+}
